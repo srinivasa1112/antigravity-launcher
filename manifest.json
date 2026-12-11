@@ -1,0 +1,74 @@
+{
+  "id": "./",
+  "name": "Antigravity Launcher",
+  "short_name": "Antigravity",
+  "description": "Quickly launch Google Antigravity and its documentation from your Android home screen.",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0E1117",
+  "theme_color": "#0E1117",
+  "categories": ["developer", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Antigravity",
+      "short_name": "Launch",
+      "description": "Open antigravity.google immediately",
+      "url": "./index.html?launch=home",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Antigravity Docs",
+      "short_name": "Docs",
+      "description": "Open Antigravity documentation",
+      "url": "./index.html?launch=docs",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Launcher Settings",
+      "short_name": "Settings",
+      "description": "Configure default URL and auto-launch",
+      "url": "./index.html?noauto=1#settings",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
